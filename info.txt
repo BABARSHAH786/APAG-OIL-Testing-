@@ -1,0 +1,461 @@
+1)	Test of Parainsadine
+Purpose of this test is to check rancidity
+3 method for rancidity check
+I)	Peroxide value.          ii) Rancidity.            Iii) Parainsidine
+
+Method of Parainsidine
+•	First we weight of Parainsidine 0.25g which is in form of solid then we add acetic acid to complete 25ml flask.
+•	Now we weight of oil sample 0.4 to 0.5 range and then add isooctane to complete 25 ml in flask 
+•	In first tube take isooctane solvent of 5ml and check absorbance noted it.
+•	Take 5ml of solution (isooctane+oil sample) in test tube and check absorbance through spectrophotometer.
+•	Now we add Parainsidine solution 1ml into isooctane and oil sample solution in tube and check absorbance
+•	Calculate Parainsidine value using formula.
+•	
+
+2) Peroxide value  in oil
+•	Weight oil sample of 5ml in flask 
+
+•	Now add 20ml acetic acid +choloroform solution with 3:2 ratio 
+•	In this step we add potassium iodide in minor quantity
+•	And put into cabinet for 1 mint
+•	After put off 
+•	Then take 30 ml distilled water in flaak
+•	Add starch indicator few drop in crude oil dark blackish appear and titrate by sodium thiosulphite and yellow original colour black will disappear
+•	In bleach oil light blackish and white colour will come and in deodorizer very light blackish and black ish to white will come 
+•	Last step titrate with sodium sulphate
+•	Crude oil pv is 2 to 5
+•	Bleach oil around 0.8
+•	Deodorizer around 0.4 to 0.5
+•	Iv range of ghee is 5 while oil is 10
+•	At 12 pv oil will rancid
+•	Cooking oil PV =10
+•	Banaspati PV=5
+
+Formula
+        Volume consumption in burrete × concentration of thiosulphate        .                                                                               V×    (0.005).  ×1000
+ PV=
+               Weight of sample
+
+
+
+
+
+3) Total Fatty Matter in By Product
+•	Take 10 to 11 gm of by product sample
+•	Then heat sample at boiling temperature
+•	Now cool down sample and add few drop of methyl orange indicator
+•	In step add 
+•	Take into stand in conical separator
+•	 add sulphuric acid till change color yellow  to orange/red
+•	Wash with filter petrol 50 ml and separate in conical flask two layer will form .
+•	Top layer is desired by product after separated our 1st wash complete 
+•	Now we heat bottom layer product again normally 60°C around
+•	And then we again wash process repeat total 3 times
+•	Now we add  brine solution (Salt 5%and water ) in top layer in this time brine solution filter it 
+•	Then we wash through distilled water 2 time
+•	Now we filter top layer product which include only fatty matter and petrol
+•	Through hot water separator we remove petrol in other side and separate fatty acid other side 
+•	Some petrol still remaining we check petrol with the help of smell
+•	Last step is drying for two hours in hot air drying.
+•	Now calculate the weight and check percentage of fatty matter
+Refractive index Test
+•	2Heat the sample till smoke will come
+•	And cool down 40 to 42 °C and take 1 to 2 drop of sample in refracto meter
+•	Check reading range of different oil around 1.5 to 1.8
+Chloride for boiler water
+•	Using chloride kid 
+•	Take sample of 50 water (kid me chota beaker hai mark tak)
+•	Add few drop of Diphenyl carbonzone till purple color come
+•	Now add nitric acid till yellowish shade
+•	Yellowish color nitric acide
+•	Mercuric nitrate solutisn  take from syringe some part show empty note reading
+•	Reading in 0.1 means 0.40 mean 40 (0.45 Jo hai 0.040 araha hoga) 
+•	Factor is 100
+
+Iodine Value Test IV
+The purpose of this test identify the sample oil type
+•	Take sample upto 0.264 for oil and 0.5288 for olein rbd. And Other IV range given in iocs method 
+•	Take potassium dichromate in oven for 30mint for moisture free after that standardization
+•	Take 20ml chloroform and add 25ml wijs solution
+•	Now add 20ml potassium iodide in top side of the flask then put in dark for 30mint.
+•	Add 30ml distilled water 
+•	In last step titrate with sodium thiosulphite.
+•	Stop titrate with yellowish appear add starch
+
+Calculation 
+Weight of potassium dichromate and take reading of titration.
+Formula =Blank – burette reading)×12.69×conc of sodium thiosulfate (0.1)
+                                         Sample weight
+
+
+TBHQ detection(anti oxidant)
+•	5 gm sample 
+•	10 ml methanol 
+•	5 ml methyl amine (2.5% in distilled water)
+•	5 ml distilled water
+•	If pink color appeared its mean TBHQ is present)
+Rancidity
+•	Weight of sample 5 gram in tube
+•	Take 5 ml HCL
+•	Take 10 ml phloroglucinol solution (0.1% in ethyl ether)
+•	Shake and check red color show sample is rancid
+Acidity as H2SO4
+Take 4 to 5 gram sample
+Then make up in 100 ml volumetric flask with distilled water 
+•	Now take 10 ml from this make up solution In flask
+•	Add few drop phenolphthalein 
+•	Then titrate with NaOH 
+Calculation
+                                                       = Volume consume of NaOH ×49×100×100
+  Acidity as H2SO4         =              ________________________________________
+                                                             10 × sample weight ×1000
+
+Neutral Oil
+•	90 gm sample
+•	Two three drop phenolphthalein 
+•	Add metholic Koh 30 % (Koh in methanol both 50%)
+•	Now add 50 ml hexane 
+•	Shake well and after some time two layer are formed.
+•	Remove the lower layer 
+•	Add again 50 ml hexane and repeat the above step.
+•	Then again add 50 ml hexane .
+•	Now make 5% brine solution 50 ml and add then shake two layer are formed remove the lower layer.
+•	Now take 50 ml distilled water and give temperature upto 100 centigrade and add in the conical flask mix will and remove the lower layer .
+•	Repeat the above step again.
+•	Now take flat bottom flask and note it’s weight .
+•	Finally collect this in the flat bottom flask .
+•	Finally distillation occur.
+SFI formula
+     Formula= D60-D20×25.         -852
+                        ____________.      _____
+                       Sample weight.         27.8
+Formula of SFI= answer ×27
+For 20 minus 852
+For 30 minus 642
+For 40 minus 430
+
+SFI theoritical dilatation formula
+       If we take 10 % H52
+      =10(amount)+90(amount)
+
+
+0.1	Pholroglucinol dissolve in ethyl ether 100 ml solution
+
+Phosphatide long method
+Take sample and moisture free
+Then take weight 3g to 3.5 g in crucible
+Then tare and add 0.5 g zinc oxide in crucible
+Now put crucible in hot plate and make it into carbonyl firm
+Then close hot plate 
+Now we go to hit room at 600 C furnace for 4 hour
+Is k bad furnace say nikalay gay
+5 ml distilled water
+Now add 5 ml HCl. 
+Phir hot plate pe 5 mint rakhay gay
+Then filter kareingay filter paper ki help say aur usko 100 ml k close volumetric flask me rakh lengay
+Us k baad potassium hydroxide 50% ka banay gay distilled water me
+Ab hum apnay jis me filter huwa hai is me KOH ka solution dalengay itna k wo colour less say milky white ho jaye
+Phir ab HCL conc dalengay Thora Thora kar k dubara wo colour less ho jaye
+Ab is ko 100 ml k close cylinder me lelengay 10 ml sample aur 50 me dalengay
+Phir humaray pass 1 sample 1 blank aur 1 standard  hoga
+Sodium Molyblate 2 ml 
+Hydrazanium sulphate 8 ml
+
+Formula image
+
+Standard solution (SS)
+
+•	Sodium Molyblate
+
+
+•	Hydrazanium sulphate (HS)
+
+•	If we have one sample for phisphotide so we have 3 solution 1 sample 2 blank and 3 standard
+
+
+•	Add 2ml sodium Molybolate in all 3
+
+•	Then add 8 ml hydrazanium sulphate in all 3
+
+
+•	Add 10 ml sample only in one which is sample
+
+•	Add standard solution only in standard 
+
+
+Sodium Molybolate Solution 
+
+•	Take 300 ml distilled water in cylinder 
+
+•	Add 140ml conc H2SO4 
+
+•	Now take different beaker add 7.5 gram sodium Molybolate in distilled water 
+
+•	Total we make 500 ml =300ml+140+7.5+distilled some then and in volume flask
+
+Cold Test
+Heat the sample 130 of oil and then filter (with the help of filter paper) in test tube.
+•	Then put into small pieces of ice 
+•	Check after 30 minutes every time till 2 hours
+•	Oil will clear and not freeze or check haziness
+Wax test
+•	Heat the sample of oil 130 and then filter (with the help of filter paper) in cylinder total sample 25ml
+•	Then add 25 ml acetone and mix
+•	Then put into small pieces of ice for 20 mint
+•	And check dot on paper is visible
+
+Vitamin test after deodorizer
+Take antimoneytrichloride few ml in test tube
+•	Add 1 to 2 drop of oil sample
+•	Check if blue color appear so vitamin is positive means present
+•	Note if light blue color mean vitamin quantity is less
+•	
+IV Test standard solution
+•		Take potassium dichromate in oven for 30mint 
+•	Take 0.10 to 0.15 potassium dichromate 
+•	50 ml distilled water
+•	Heat and shake well sample
+•	Now add 5 ml conc HCL
+•	Add 10 ml potassium iodide (15 %)
+•	Put in dark for 20 mints
+•	Add distilled water 
+•	Titrate yellowish stop add starch
+•	Greenish color appear stop titration 
+Formula: (sample weight of potassium dichromate ×1000)÷(49×burette reading)
+Phenolphthalein indicator making procedure
+•	1 gram phenolphthalein 
+•	99 gram spirit 
+•	After heating
+•	Titrate with NaOH till light pink color 
+•	Done 
+
+Phosphatides
+Take 10 gram sample then moisture free 
+After Take 3 gram to 3.5 gram sample in crucible And note reading 
+•	0.5 gram zinc oxide powder heated slowly on hot platewhen black carbonyl it take 2 to 7 hours
+•	then put in
+•	Furnace at 600 to 700 celcius and add 5 ml DW and 5 ml concentrated HCl then boil become greenish for 5 mint
+•	Then filter into 100 ml volumetric flask then washed with D.W removed funnel and filter then add 50% KOH sample become You then add concentrated HCl become transparent then make up with D.C
+
+•	Take 10 ml from 100 ml sample add into 50 ml Volumetric flask then add 8 ml hydrazine sulphate 
+
+Phosphorus value calculation
+       Phosphatide value ×30
+ 10000
+
+ IV Test
+•	Make potassium iodide fresh
+•	1)Take 7.5 gram pattasium iodide(15%) and and water till complete 50 gram
+•	Take sample 0.2644 in IV flask and note down reading of sample
+•	Add 20 ml choloroform
+•	Then add 25 ml wijs solution from pipette
+•	And now sealed flask from cap 
+•	Add potassium iodide 20 ml on top 
+•	Put into dark for 30 mint
+•	Cap ko hatha deingay slowly 
+•	Now 30 ml distilled water 
+•	Titrate with sodium thiosulfate When blackish to yellowish color come stop titration add starch
+•	Now titration continue and colorless appear so it’s our final reading
+•	Note reading and use formula
+Formula:
+( Blank reading - Sample reading )× standarization of thio sulphate(0.1024)×12.69
+     Sample weight
+
+CLOUD POINT TEST
+•	Heat sample 70°C  
+•	Add sample till mark 
+•	Take beaker 500 ml with ice and water
+•	Check temperature with help of thermometer
+•	Check thermometer bulb not visible and note down reading
+
+
+How To check purity %
+•	Take 1 gram phosphorous acid (liquid) in 250 ml flask
+•	Add distilled water till 250 ml mark mixed properly
+•	Take 10 ml from these 250 ml in new flask 
+•	Add indicator phenolphthalein in flask 5 to 6 drop 
+•	Now titrate with NaOH (.O5N) 
+•	Note reading and used formula
+Formula
+
+     ( Burrette Reading ×Normality.of NaOH×eq.wt of sample of phosphoric acid(49)×100 )÷(1000×10 ×sample weight(Jo k 1 gram Lena hai)
+For caustic value
+             =B.R ×0.0532×49×100
+           ________________________
+                (1000×10×1)
+And 92
+For bleacheability of acidity 
+
+             =B.R ×0.0532×36.5×100×100
+
+           ________________________
+
+                (1000×10×10)
+
+
+
+Boiler Water
+Chloride ko chor kar sab ki TDS aur PH check karatay hain
+•	Softener 1 , softener 2 and feed water ki hardness check karatay hai 
+•	Boiler Water ki alkalinity check kartay hai and pH  TDS b
+Hardness method
+•	Take 50 ml sample and add solochrome black tea with salt powder and Ammonia buffer 
+•	Then titrate 
+Formula
+Reading ×20
+Alkalinity method 
+Formula caustic alkalinity=B.R ×Normality of HCL(0.1N) ×40×10ki power 6
+Pura divide (1000×sample weight)
+Formula total alkalinity=B.R ×Normality of HCL(0.1N) ×100×10ki power 6
+Pura divide (1000×sample weight)
+
+Alkalinity method 
+•	Take 20 ml water in measuring cylinder and 
+•	Add phenolphthalein 
+•	Then titrate note reading 
+•	Now add methyl orange 
+•	Again titrate note reading
+(Last reading – first reading ) ×1000and I think divide by 2 
+(Second reading -first reading)×1000
+Solution of solochrome lacti
+•	Solo chrome Lacti for hardness (Powder of black color)
+•	Solochrome  lacti 0.2gram 
+•	19.8 gram salt and then mixed
+
+
+Ranges
+Moisture range SBO imp 0.20
+Moisture range RSO         0.20
+Dry out range   Less than 0.10
+
+ICheck CHROMA 3 
+FOUR step vitamin test with the help of apparatus with measurements of vitamin quantity
+•	Blank measurements
+•	Sample injection
+•	Reaction & Measurements
+•	Results display
+Make sure battery fully charge
+•	Device control mode
+•	Use arroy key go to sample mode
+•	Remove metal cap from measurements chamber
+•	Pressing green measurements button
+•	Display show insert blank
+•	Take a new reagents vial and place it in the measurements chamber
+•	Make sure do not touch glass vial just hold with top
+•	Press green button display will show prepare for measurements
+•	Use same vial to inject sample
+•	Mixing well sample oil
+•	Take 0.3ml with the help of syringe without needle
+•	Ab needle lagani hai 0.1 ml pe and put into vial 
+•	Put syringe between vial and drop karna hai syringe k help say oil ko wall of vial k 
+•	Oil Jo hai top layer banay ga
+•	Direct oil syringe say drop nahe karna
+•	Display show karay ga prepare for measurements
+•	Press green button for start measurements
+•	Display indicate mixed sample at Zeo
+•	Now vial ko 2 Marta mixed karenigay (Yani 2 dafa hilaeingay Sirf) aur foran insert kardeingay
+•	Measurements me 30 second lageingay
+
+
+Starch Solution 
+•	Starch solution 1 %
+•	Take starch 1 gm
+•	And add distilled water to complete 100 gm
+•	Now heat at 90 or above and mixed solution with rod 
+•	Wait to cool down and now filled in bottle or elsewhere
+Solution of solochrome lacti
+•	Solo chrome Lacti for hardness (Powder of black color)
+•	Solochrome  lacti 0.2gram 
+•	19.8 gram salt and then mixed
+Phosphatide Test simple method (easy shortcut)
+•	10 gram  sample (oil)
+•	30 ml  acetone in conical flask
+•	Then heat 5 mint at medium  temperature (take care sample not boil because acetone volatile )
+•	Put sample on heater and remove when boil start repeated it 5 mints
+•	15 mint cool in refrigerator
+•	Then add solochrome black T 
+•	And also add ammonia buffer
+•	Now titrate with EDTA 0.1N
+•	Greenish appear just stop(or color change light blue to purple) or any other color change stop titrate
+
+Formula=       B.R×0.01×0.0313×1000000
+                   ______________________________
+                     Sample weight
+
+
+Nickle test
+5 to 10 ml distilled water
+5 ml concentrated H2SO4
+Then heat 5 to 10 mint 
+Then filter in 100 ml closed flasks ( carefully bc of H2SO4 conc and )
+And add water in filter paper (aim to ranse)
+Now filter complete add H2SO4 in small quantity just clear sample
+•	Now take beaker make 50% KOH (Take 10 gram KOH and 10 gram water)
+•	Add H2SO4 few drop in beaker
+Take 1 ml bromine water in all for(G,J ,blank and std)
+Di glyoxime
+Std me amonium nickle sulphate daleingay aur last me water jis say colour pink ho jaye ga
+Last step spectrophotometer me absorbance check kareingay 445nm pe
+
+Phosphatide 
+•	Take crucible ( check alphabet of crucible down side written it)
+•	Take zinc oxide 0.5 gram
+•	Now take sample 3 to 3.5 gram
+Ppm to %
+(Ans×30)÷10000
+
+Ammonia Solution 
+•	14.20g ammonium chloride in beaker
+•	1.20g EDTA 2Na Di hydrate
+•	0.80g mmagnesium sulphate 
+•	Then this dissolve in distilled water around 35 to 50
+•	Then you take in separate bottle 168 ml ….bottle pe Naam dekhna hai
+•	Aur phir beaker walay solution ko bottle me daleingay
+•	Aur 250 ml Tak distilled water add kareingay 
+
+
+Viva /Theory of all test questions
+FFA:FFA is the amount of broken fatty acid which neutralize by alkali
+
+Per oxide value (PV): In term of milli equivalent peroxide per 1 kg of sample.which oxidized potassium iodide oxidized under testing condition 
+Rancidity: Oxidation of oil by light ,heat ,air and moisture.
+Cloud point: temperature at which crystal form or first stage of crystallization.
+Iodine Value: measure of unsaturation of fatty acid/ number of centigram of iodine absorbed per gram of sample 
+Slip Melting point: is index of the temperature at which fat become soften to slip or run
+Refractive index: is ratio of speed of light in vacuum  to speed in substances
+Soap content is alkalinity of substances 
+Cold test measures the resistance of the sample to crystallization and commonly used as an index of winterizing
+Halphen test /Detection of cotton seed of vegetables oil and fat:this test is qualitatively detection of cotton seed.
+Smoke /Flash point : fats 350 °F ,  lard 361 to 401,shortening (356 to 370) vegetables oil(441 to 450)°F
+Wax test : Acetone are wax soluble when it react with wax it become hazy
+Total Fatty Matter : substances which are soluble in ordinary fat solvent
+TDS is total dissolve solid is expressed in ppm
+Hardness is measured calcium and magnesium salt concentration.
+Carbonmonoxide
+Limit near to boiler is 10 ppm and measure 10 feet far away to desired place
+
+
+
+0.644 salt make up with distilled water UpTo 100 g
+Then take pH and 
+Expiry wali date me star ka matlab hota hai k Penni (logo Jo hai wo warehouse me lagay hai)
+Jab k # ka matlab hai k Penni Jo hai wo reworking ki hai
+
+
+Nutritional International Miller for nutrition training 
+•	Kpk produce more loose oil 29% as compared to other province 
+•	If percentage increase from 20 % of micronutrients deficiency in any province/country so fortification is compulsorily 
+•	30 % death Jo hai cardiovascular disease kivus jiwaja iTFA industrial produced trans fat
+•	Malnutrition stunning reason short height
+•	Bio fortification b hai jis me direct land mean agriculture k through achieve hoti hai lakin is ka aik majore disadvantage ye hai k is say production kaam hoti hai
+•	Due to heat fat burn hoga aur acrolimide and acrlyine produce kartay hai jis say mouth me chapak feel hoti hai(like bakarkhani jaisay)
+What is ideal oil 
+•	Cost 
+•	Nutrient 
+•	Functionality 
+Stages of oil during fry
+•	Breaking oil: is me first fry achi nahe hoti like color crispeness taste etc
+•	Fresh oil
+•	Optimum oil: best point for cooking 
+•	Degrading 
+•	Running away
